@@ -2,6 +2,8 @@
 
 A production-grade, hardware-aware linear algebra engine implemented from scratch in Python and NumPy. This project is built for elite portfolio demonstration in ML Systems and High-Performance Computing (HPC) engineering tracks.
 
+**🚀 Live Interactive Demo & Cache Simulator:** [matrix-multiplication-accelerator.vercel.app](https://matrix-multiplication-accelerator.vercel.app/)
+
 It explicitly demonstrates how to bypass the naive $O(N^3)$ triple-loop cache eviction trap by optimizing for **CPU cache hierarchy, data layout locality, zero-copy slicing, and GIL-free shared-memory multiprocessing**.
 
 ---
@@ -72,12 +74,13 @@ Run the diagnostics and benchmark suite directly:
 python accelerator.py
 ```
 
-### 2. Run the Notion-Style Web Console & Cache Simulator
-Host the visual web visualizer locally:
-```bash
-python -m http.server 8000
-```
-Open your browser and navigate to: **[http://localhost:8000](http://localhost:8000)**
+### 2. Access the Notion-Style Web Console & Cache Simulator
+*   **Live Web Deploy**: Access the console instantly at **[matrix-multiplication-accelerator.vercel.app](https://matrix-multiplication-accelerator.vercel.app/)**
+*   **Host Locally**: Alternatively, serve the visual web visualizer locally:
+    ```bash
+    python -m http.server 8000
+    ```
+    Open your browser and navigate to: **[http://localhost:8000](http://localhost:8000)**
 
 *   **Sliders**: Dynamically adjust L1 Cache size and snap block dimensions $B$.
 *   **Simulator**: Step through loop steps to visually watch Cache Hits (green) and Cache Misses (red) occur as the cursor sweeps.
